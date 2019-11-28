@@ -24,10 +24,10 @@ Info) Coordinate I/O rate 10.1 frames/sec, 155 MB/sec, 24.9 sec
 
 #### VSperegrine
 Info) Using plugin xtc for coordinates from file traj_md_no_W_ION.xtc
-Info) Coordinate I/O rate 8.18 frames/sec, 125 MB/sec, 30.8 sec
+Info) Coordinate I/O rate 7.78 frames/sec, 119 MB/sec, 32.4 sec
 
 #### VSlocal
-**THIS IS NOT TESTED YET**
+***NOT TESTED YET***
 
 #### VSnvme
 Info) Using plugin xtc for coordinates from file traj_md_no_W_ION.xtc
@@ -38,8 +38,7 @@ Copying the gro and xtc to the md-fw → Peregrine = 16 sec
 Copying the gro and xtc to the Peregrine → VSnvme =  2 sec
 
 ### CONCLUSION
-Opening a file at the visualization server actually takes longer than on our local machines. There is no difference observed between the NVMe and peregrine spinning disks. The fact that the peregrine spinning disks are a bit slower is understandable due to the fact that the drives are not in the node itself. However, the NVMe should be in the node itself and should outperform our local spinning drives by a non-trivial amount. Therefore there appears to be something wrong with the current set-up/utilization of the NVMe drives.
-Rendering a single frame
+Opening a file at the visualization server actually takes longer than on our local machines. There is hardly any difference observed between the NVMe and peregrine spinning disks. The fact that the peregrine spinning disks are a bit slower is understandable due to the fact that the drives are not in the node itself. However, the NVMe should be in the node itself and should outperform our local spinning drives by a non-trivial amount. Therefore there appears to be something wrong with the current set-up/utilization of the NVMe drives.
 
 ## In-memory OPTIX raytracing with Chalky VDW 2.0 + AO (60) + AA (60) + Shadows, frame 0 
 *Remember trash in trash out. You do not want to have high resolution noise which is not important for our data. This will allow you to compress you images in a much nicer manner. This is extra important for video!*
