@@ -32,7 +32,7 @@ Without getting too technical we will show some rendering settings that will hel
 
 `render aasamples TachyonLOptiXInternal 3000` dependent on the severeness of DoF, but a solid standard
 
-`render aosamples TachyonLOptiXInternal 1` every aasample comes with 1 aosample, which gives 3000 aosamples
+`render aosamples TachyonLOptiXInternal 1` every aasample comes with 1 aosample, which makes 3000 aosamples
 
 `set env(VMDOPTICXIMAGESIZE) "x y"` the resolution (x, y) in pixels, this only affects OptixRendering (both with and without RTX)
 
