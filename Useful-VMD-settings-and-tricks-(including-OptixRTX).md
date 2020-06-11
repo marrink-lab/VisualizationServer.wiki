@@ -37,7 +37,7 @@ Without getting too technical we will show some rendering settings that will hel
 `set env(VMDOPTICXIMAGESIZE) "x y"` the resolution (x, y) in pixels, this only affects OptixRendering (both with and without RTX)
 
 ## Monitoring tools
-It is highly recommended to have some secondary terminals open to monitor CPU GPU RAM and VRAM usage. This to see if all resources are utilized and to make sure you are not running out of (V)RAM. Since the system has 1.5TB of RAM it is pretty hard to run dry. However, the total VRAM is only 96GB (2x 48GB) which is much easier to fill. Filling up RAM causes unbearable system slow down. Filling up VRAM causes the GPU to dump the task (a not so nice crash potentially affecting other graphical applications). Both situations are highly undesirable. It is much better to stop whatever you are than letting the (V)RAM run out!
+It is highly recommended to have some secondary terminals open to monitor CPU, GPU, RAM and VRAM usage. This to see if all resources are utilized and to make sure you are not running out of (V)RAM. Since the system has 1.5TB of RAM it is pretty hard to run dry. However, the total VRAM is only 96GB (2x 48GB) which is much easier to fill. Filling up RAM causes unbearable system slow down. Filling up VRAM causes the GPU to dump the task (a not so nice crash potentially affecting other graphical applications). Both situations are highly undesirable. It is much better to stop before letting the (V)RAM run out!
 
 `watch nvidia-smi` videocard(s) monitoring tool for NVIDIA
 
