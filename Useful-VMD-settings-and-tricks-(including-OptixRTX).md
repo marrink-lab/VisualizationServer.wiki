@@ -12,7 +12,7 @@ At the time of writing the newest pre-compiled VMD binary is 1.9.4a42. This bina
 
 `/software/software/VMD/TARGET_VERSION/bin/vmd`
 
-For the past months/year there have been issues with the NVIDA drivers and VMD regarding OptixRTX rendering and for now there is no version of VMD which can do all features of the non-RTX Optix GPU rendering. However, knowing how to work around those problems can have a pretty relevant impact on rendering/analysis performance. If for you performance is not that important and you just want to work with your large systems in the first place, the next two lines should be placed in your `~/.vmdrc`. The first line disables the RTX acceleration of InternalGPU rendering. The second line makes it so that interactive rendering works as intended (only one GPU is used for computation and the other one is used for showing the rendering results in real time).
+For the past months/year there have been issues with the NVIDA drivers and VMD regarding OptixRTX rendering and for now there is no version of VMD which can do all features of the non-RTX Optix GPU rendering. However, knowing how to work around those problems can have a pretty relevant impact on rendering/analysis performance. If for you performance is not that important and you just want to work with your large systems in the first place, the  two lines below should be placed in your `~/.vmdrc`. The first line disables the RTX acceleration of InternalGPU rendering. The second line makes it so that interactive rendering works as intended (only one GPU is used for computation and the other one is used for showing the rendering results in real time).
 
 `export VMDOPTIXNORTX=1`
 
